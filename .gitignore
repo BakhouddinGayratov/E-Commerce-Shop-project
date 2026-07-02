@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Django
+db.sqlite3
+media/
+staticfiles/
+
+# Stray upload artifacts (misconfigured MEDIA_ROOT runs)
+/product/
+/products/
+
+# Virtual environment
+env/
+venv/
+.venv/
+
+# Editor / IDE
+.idea/
+.vscode/
+
+# Env vars / secrets
+.env
